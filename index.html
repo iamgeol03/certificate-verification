@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Verificación de Diploma</title>
+</head>
+<body>
+
+<h2>Verificación de Certificado</h2>
+<div id="resultado">Verificando...</div>
+
+<script>
+  // Obtener ID desde la URL
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+
+  fetch("data.json")
+    .then(res => res.json())
+    .then(data => {
+      const resultado = document.getElementById("resultado");
+
+      const alumno = data.find(item => item.id === id);
+
+      if (alumno) {
+        resultado.innerHTML = `
+          <p style="color:green;">✔ Certificado válido</p>
+          <p><b>Nombre:</b> ${alumno.nombre}</p>
+          <p><b>Curso:</b> ${alumno.curso}</p>
+          <p><b>Fecha:</b> ${alumno.fecha}</p>
+          <p><b>ID:</b> ${alumno.id}</p>
+        `;
+      } else {
+        resultado.innerHTML = `
+          <p style="color:red;">❌ Certificado NO válido</p>
+        `;
+      }
+    });
+</script>
+
+</body>
+</html>
