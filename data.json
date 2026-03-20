@@ -2,28 +2,28 @@
   {
     "id": "DL-2026-A1B2C3",
     "nombre": "Juan Pérez",
-    "curso": "Programación en Sketchware",
+    "curso": "Desarrollo de aplicaciones android con Sketchware Pro",
     "fecha": "2026-03-10",
     "estado": "valido"
   },
   {
     "id": "DL-2026-D4E5F6",
     "nombre": "María Gómez",
-    "curso": "Desarrollo de Apps Móviles",
+    "curso": "Desarrollo de aplicaciones android con Sketchware Pro",
     "fecha": "2026-03-10",
     "estado": "valido"
   },
   {
     "id": "DL-2026-G7H8I9",
     "nombre": "Carlos López",
-    "curso": "Introducción a Java",
+    "curso": "Desarrollo de aplicaciones android con Sketchware Pro",
     "fecha": "2026-03-10",
     "estado": "valido"
   },
   {
     "id": "DL-2026-J1K2L3",
     "nombre": "Ana Torres",
-    "curso": "Lógica de Programación",
+    "curso": "Desarrollo de aplicaciones android con Sketchware Pro",
     "fecha": "2026-03-10",
     "estado": "valido"
   }
